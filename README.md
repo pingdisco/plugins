@@ -7,9 +7,8 @@ Your users' feedback in your coding agent: it sorts their messages into discussi
 ```
 claude plugin marketplace add pingdisco/plugins
 claude plugin install ping-disco@ping-disco
+claude mcp login plugin:ping-disco:ping-disco
 ```
-
-Then run `/mcp`, pick `plugin:ping-disco:ping-disco` and sign in.
 
 ## Codex
 
@@ -21,7 +20,7 @@ codex mcp login ping-disco
 
 ## Signing in
 
-The first time, your browser opens Ping Disco: sign in, pick the projects your agent may use, and allow. No token to copy. You can revoke the access any time in your project's settings.
+The last command opens Ping Disco in your browser: sign in, pick the projects your agent may use, and allow. No token to copy. You can revoke the access any time in your project's settings.
 
 ## Try it
 
