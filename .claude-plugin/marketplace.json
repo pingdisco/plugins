@@ -1,0 +1,15 @@
+{
+  "name": "ping-disco",
+  "description": "The Ping Disco plugin for coding agents.",
+  "owner": {
+    "name": "Ping Disco",
+    "url": "https://pingdisco.com"
+  },
+  "plugins": [
+    {
+      "name": "ping-disco",
+      "source": "./ping-disco",
+      "description": "Your users' feedback in your coding agent: sort it into discussions, answer them and watch for new messages."
+    }
+  ]
+}

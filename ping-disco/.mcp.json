@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ping-disco": {
+      "type": "http",
+      "url": "https://app.pingdisco.com/mcp"
+    }
+  }
+}

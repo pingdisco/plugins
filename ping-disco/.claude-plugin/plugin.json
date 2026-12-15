@@ -1,0 +1,18 @@
+{
+  "name": "ping-disco",
+  "version": "0.1.0",
+  "description": "Your users' feedback in your coding agent: sort it into discussions, answer them and watch for new messages. Sign in to Ping Disco in your browser the first time.",
+  "author": {
+    "name": "Ping Disco",
+    "url": "https://pingdisco.com"
+  },
+  "homepage": "https://pingdisco.com",
+  "license": "Proprietary",
+  "keywords": [
+    "feedback",
+    "beta testers",
+    "users",
+    "support"
+  ],
+  "privacyPolicyUrl": "https://pingdisco.com/privacy"
+}

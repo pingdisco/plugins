@@ -1,0 +1,12 @@
+{
+  "name": "ping-disco",
+  "interface": { "displayName": "Ping Disco" },
+  "plugins": [
+    {
+      "name": "ping-disco",
+      "source": { "source": "local", "path": "./ping-disco" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Developer Tools"
+    }
+  ]
+}

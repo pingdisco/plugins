@@ -1,0 +1,28 @@
+{
+  "name": "ping-disco",
+  "version": "0.1.0",
+  "description": "Your users' feedback in your coding agent: sort it into discussions, answer them and watch for new messages.",
+  "author": { "name": "Ping Disco", "url": "https://pingdisco.com" },
+  "homepage": "https://pingdisco.com",
+  "license": "Proprietary",
+  "keywords": ["feedback", "beta testers", "users", "support"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Ping Disco",
+    "shortDescription": "Your users' feedback, sorted by your coding agent",
+    "longDescription": "Ping Disco collects the feedback of the people you invite into your app. With this plugin your coding agent sorts it into discussions, answers your users, tells them when a fix is ready to test and watches for new messages. You sign in to Ping Disco in your browser and pick the projects it may use.",
+    "developerName": "Ping Disco",
+    "category": "Developer Tools",
+    "capabilities": ["Interactive", "Read", "Write"],
+    "websiteURL": "https://pingdisco.com",
+    "privacyPolicyURL": "https://pingdisco.com/privacy",
+    "termsOfServiceURL": "https://pingdisco.com/terms",
+    "defaultPrompt": [
+      "Sort my users' feedback in Ping Disco",
+      "Watch Ping Disco",
+      "Which Ping Disco discussions wait for an answer?"
+    ],
+    "logo": "./assets/logo.png"
+  }
+}
